@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Безпечний Інтернет — навчальний сайт</title>
+<style>
+:root{--blue:#2563eb;--sky:#eaf4ff;--ink:#183153;--mint:#dff8ef;--yellow:#fff4c2;--pink:#ffe5ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#eaf4ff,#f7f1ff);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,#2563eb,#7c3aed);color:white;text-align:center;padding:42px 18px 34px}
+header .emoji{font-size:48px}
+header h1{font-size:clamp(28px,5vw,46px);margin:8px 0}
+header p{margin:6px auto;max-width:720px}
+.author{display:inline-block;margin-top:12px;padding:8px 16px;border-radius:30px;background:#ffffff25}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:#fff;box-shadow:0 3px 14px #18315318}
+nav button{border:0;border-radius:24px;padding:10px 17px;background:#edf3ff;color:#24477d;font-weight:bold;cursor:pointer}
+nav button.active,nav button:hover{background:var(--blue);color:white}
+main{max-width:980px;margin:28px auto;padding:0 16px 40px}
+.page{display:none;animation:fade .25s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:.3;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{background:white;border-radius:22px;padding:24px;margin:18px 0;box-shadow:0 8px 24px #26466d12}
+h2{color:#2457b8;margin-top:0;font-size:28px}
+h3{margin-bottom:6px;color:#234c88}
+.intro{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.tile{border-radius:18px;padding:18px;background:var(--sky)}
+.tile:nth-child(2){background:var(--mint)}.tile:nth-child(3){background:var(--yellow)}.tile:nth-child(4){background:var(--pink)}
+.tile .big{font-size:30px}
+.rule{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:16px;background:#f3f7ff;margin:12px 0}
+.rule .num{flex:0 0 42px;height:42px;border-radius:50%;background:#dce9ff;color:#2457b8;display:grid;place-items:center;font-weight:bold;font-size:20px}
+.tip{background:#fff4c2;border-left:5px solid #f4c542;padding:16px;border-radius:12px;font-weight:bold}
+.question{padding:16px;background:#f5f8ff;border-radius:16px;margin:14px 0}
+.options{display:grid;gap:8px;margin-top:10px}
+.options label{background:white;border:1px solid #dce6f5;padding:10px 12px;border-radius:12px;cursor:pointer}
+.options label:hover{border-color:var(--blue)}
+input[type=radio]{margin-right:8px}
+.action{border:0;border-radius:25px;padding:11px 20px;background:var(--blue);color:white;font-weight:bold;cursor:pointer;margin-top:12px}
+.action:hover{background:#1749b5}
+.result{font-weight:bold;margin-top:12px}
+footer{text-align:center;padding:24px;color:#5c6e86}
+.small{color:#61738c}
+@media(max-width:540px){header{padding-top:28px}.card{padding:18px}nav button{padding:9px 12px;font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="emoji">🛡️🌐</div>
+  <h1>БЕЗПЕЧНИЙ ІНТЕРНЕТ</h1>
+  <p><strong>Навчальний сайт для учнів початкової школи</strong></p>
+  <div class="author">Авторка: Ткаченко Аміна, 3-Б</div>
+</header>
+<nav aria-label="Головна навігація">
+  <button class="active" data-page="home">🏠 Головна</button>
+  <button data-page="learn">📚 Вивчаємо</button>
+  <button data-page="practice">✏️ Закріплюємо</button>
+  <button data-page="test">⭐ Перевіряємо</button>
+</nav>
+<main>
+<section id="home" class="page active">
+  <div class="card">
+    <h2>Ласкаво просимо!</h2>
+    <p class="intro">Інтернет допомагає нам навчатися, спілкуватися, знаходити цікаву інформацію та розважатися. Але під час користування мережею потрібно дотримуватися правил безпеки.</p>
+    <p><strong>Мета сайту:</strong> навчити дітей безпечно користуватися Інтернетом, захищати особисту інформацію та правильно поводитися в мережі.</p>
+  </div>
+  <div class="card">
+    <h2>Що таке Інтернет?</h2>
+    <p>Інтернет — це всесвітня мережа, яка об’єднує комп’ютери та інші пристрої. Завдяки Інтернету ми можемо знаходити інформацію, дивитися навчальні відео, читати книжки та спілкуватися.</p>
+  </div>
+  <div class="card">
+    <h2>Чого ми навчимося?</h2>
+    <div class="grid">
+      <div class="tile"><div class="big">🔒</div><strong>Безпека</strong><br>Дізнаємося про правила безпечної поведінки в Інтернеті.</div>
+      <div class="tile"><div class="big">🙈</div><strong>Особисті дані</strong><br>Навчимося захищати особисту інформацію.</div>
+      <div class="tile"><div class="big">🔑</div><strong>Паролі</strong><br>Дізнаємося, як створювати надійні паролі.</div>
+      <div class="tile"><div class="big">🕵️</div><strong>Уважність</strong><br>Навчимося розпізнавати підозрілі повідомлення.</div>
+    </div>
+    <p style="margin-top:18px">Також перевіримо свої знання за допомогою цікавих завдань!</p>
+    <button class="action" onclick="showPage('learn')">Почати навчання →</button>
+  </div>
+</section>
+
+<section id="learn" class="page">
+  <div class="card">
+    <h2>📚 Правила безпечної роботи в Інтернеті</h2>
+    <div class="rule"><div class="num">1</div><div><h3>Захищай особисту інформацію</h3>Не повідомляй незнайомцям своє прізвище, адресу, номер телефону, паролі та інші особисті дані.</div></div>
+    <div class="rule"><div class="num">2</div><div><h3>Створюй надійні паролі</h3>Пароль повинен бути складним. Не використовуй прості комбінації та не повідомляй пароль іншим людям.</div></div>
+    <div class="rule"><div class="num">3</div><div><h3>Не відкривай підозрілі посилання</h3>Не переходь за невідомими посиланнями та не завантажуй файли від незнайомців.</div></div>
+    <div class="rule"><div class="num">4</div><div><h3>Будь ввічливим у мережі</h3>Не ображай інших людей, не поширюй неправдиву інформацію та не відповідай на образливі повідомлення.</div></div>
+    <div class="rule"><div class="num">5</div><div><h3>Звертайся до дорослих</h3>Якщо в Інтернеті ти побачив щось дивне, неприємне або незрозуміле, розкажи про це батькам чи вчителю.</div></div>
+    <div class="tip">💡 Пам’ятай! Інтернет може бути корисним і цікавим, якщо користуватися ним відповідально!</div>
+  </div>
+</section>
+
+<section id="practice" class="page">
+  <div class="card">
+    <h2>✏️ Закріплюємо знання</h2>
+    <h3>Завдання 1. Обери правильну відповідь.</h3>
+    <p>Що потрібно робити, якщо незнайомець в Інтернеті запитує твою адресу?</p>
+    <div class="options" id="practiceOptions">
+      <label><input type="radio" name="practice" value="a">А) Повідомити адресу.</label>
+      <label><input type="radio" name="practice" value="b">Б) Не повідомляти особисту інформацію та розповісти дорослим.</label>
+      <label><input type="radio" name="practice" value="c">В) Надіслати номер телефону.</label>
+    </div>
+    <button class="action" onclick="checkPractice()">Перевірити</button>
+    <div id="practiceResult" class="result" aria-live="polite"></div>
+  </div>
+  <div class="card">
+    <h3>Завдання 2. Так чи ні?</h3>
+    <div class="question">1. Можна повідомляти свій пароль друзям.<br><strong>Відповідь: Ні.</strong></div>
+    <div class="question">2. Потрібно бути ввічливим в Інтернеті.<br><strong>Відповідь: Так.</strong></div>
+    <div class="question">3. Можна відкривати всі невідомі посилання.<br><strong>Відповідь: Ні.</strong></div>
+    <div class="question">4. Якщо щось турбує в мережі, потрібно звернутися до дорослих.<br><strong>Відповідь: Так.</strong></div>
+  </div>
+  <div class="card">
+    <h3>Завдання 3. Закінчи речення</h3>
+    <ul>
+      <li>Мій пароль повинен бути…</li>
+      <li>Незнайомцям не можна повідомляти…</li>
+      <li>Якщо я отримав підозріле повідомлення, то…</li>
+    </ul>
+    <p class="small">Подумай і дай відповіді усно або запиши їх у зошит.</p>
+  </div>
+</section>
+
+<section id="test" class="page">
+  <div class="card">
+    <h2>⭐ Перевір свої знання!</h2>
+    <p>Обери одну правильну відповідь у кожному запитанні, а потім натисни кнопку «Перевірити результат».</p>
+    <form id="quiz">
+      <div class="question"><strong>1. Що таке Інтернет?</strong><div class="options">
+        <label><input type="radio" name="q1" value="a">А) Всесвітня комп’ютерна мережа.</label>
+        <label><input type="radio" name="q1" value="b">Б) Іграшка.</label>
+        <label><input type="radio" name="q1" value="c">В) Книжка.</label>
+      </div></div>
+      <div class="question"><strong>2. Чи можна повідомляти незнайомцям свій пароль?</strong><div class="options">
+        <label><input type="radio" name="q2" value="a">А) Так.</label>
+        <label><input type="radio" name="q2" value="b">Б) Ні.</label>
+      </div></div>
+      <div class="question"><strong>3. Що робити з підозрілими посиланнями?</strong><div class="options">
+        <label><input type="radio" name="q3" value="a">А) Відкривати їх.</label>
+        <label><input type="radio" name="q3" value="b">Б) Не переходити за ними.</label>
+      </div></div>
+      <div class="question"><strong>4. До кого звернутися, якщо в Інтернеті виникла проблема?</strong><div class="options">
+        <label><input type="radio" name="q4" value="a">А) До незнайомця.</label>
+        <label><input type="radio" name="q4" value="b">Б) До батьків або вчителя.</label>
+      </div></div>
+      <div class="question"><strong>5. Як потрібно спілкуватися в мережі?</strong><div class="options">
+        <label><input type="radio" name="q5" value="a">А) Ввічливо та доброзичливо.</label>
+        <label><input type="radio" name="q5" value="b">Б) Ображати інших.</label>
+      </div></div>
+      <button class="action" type="button" onclick="checkQuiz()">Перевірити результат</button>
+      <button class="action" type="reset" style="background:#718096">Почати спочатку</button>
+    </form>
+    <div id="quizResult" class="result" aria-live="polite"></div>
+  </div>
+  <div class="card">
+    <h2>🎉 Молодець!</h2>
+    <p>Ти завершив навчання та повторив основні правила безпечної роботи в Інтернеті!</p>
+    <div class="tip">Пам’ятай: безпека в Інтернеті починається з тебе! 💙</div>
+  </div>
+</section>
+</main>
+<footer>© Навчальний сайт «Безпечний Інтернет» · Ткаченко Аміна, 3-Б</footer>
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function checkPractice(){
+  const chosen=document.querySelector('input[name="practice"]:checked');
+  const out=document.getElementById('practiceResult');
+  if(!chosen){out.textContent='Спочатку обери відповідь.';out.style.color='#b45309';return;}
+  out.textContent=chosen.value==='b'?'Правильно! Молодець! 🌟':'Спробуй ще раз. Особисту інформацію потрібно берегти!';
+  out.style.color=chosen.value==='b'?'#16804a':'#b45309';
+}
+function checkQuiz(){
+  const answers={q1:'a',q2:'b',q3:'b',q4:'b',q5:'a'};
+  let score=0,answered=0;
+  Object.keys(answers).forEach(q=>{
+    const chosen=document.querySelector('input[name="'+q+'"]:checked');
+    if(chosen){answered++;if(chosen.value===answers[q])score++;}
+  });
+  const out=document.getElementById('quizResult');
+  if(answered<5){out.textContent='Дай відповідь на всі 5 запитань. Зараз заповнено: '+answered+' із 5.';out.style.color='#b45309';return;}
+  const message=score===5?'Чудово! Усі відповіді правильні! 🏆':score>=3?'Гарна робота! Правильних відповідей: ':'Потрібно ще трохи повторити правила. Правильних відповідей: ';
+  out.textContent=message+(score===5?'':score+' із 5.')+' Пам’ятай правила безпеки в Інтернеті!';
+  out.style.color=score>=3?'#16804a':'#b45309';
+}
+document.getElementById('quiz').addEventListener('reset',()=>{document.getElementById('quizResult').textContent='';});
+</script>
+</body>
+</html>
